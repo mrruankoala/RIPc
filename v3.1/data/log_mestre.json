@@ -1,0 +1,581 @@
+[
+    {
+        "id_experimento": "20260115_001525",
+        "video_original": "vd21.mp4",
+        "data_processamento": "15/01/2026 00:17:58",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260115_001525\\resultado_assinatura_visual_20260115_001525.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 12.67,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        17,
+                        196
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260115_001525\\resultado_heatmap_20260115_001525.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.2,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        334,
+                        170
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_235809",
+        "video_original": "vd2.mp4",
+        "data_processamento": "15/01/2026 00:00:25",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_235809\\resultado_assinatura_visual_20260114_235809.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 10.65,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        233,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_235809\\resultado_heatmap_20260114_235809.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.0,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        366,
+                        159
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_235540",
+        "video_original": "vd42.mp4",
+        "data_processamento": "14/01/2026 23:56:14",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_235540\\resultado_assinatura_visual_20260114_235540.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 19.5,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        0,
+                        108
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_235540\\resultado_heatmap_20260114_235540.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 39.56,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        9,
+                        57
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_233635",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 23:41:06",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_233635\\resultado_assinatura_visual_20260114_233635.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 10.65,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        233,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_233635\\resultado_heatmap_20260114_233635.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 11.66,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        157,
+                        161
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_233033",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 23:32:59",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_233033\\resultado_assinatura_visual_20260114_233033.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 10.65,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        233,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_233033\\resultado_heatmap_20260114_233033.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 36.96,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        589,
+                        95
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_230608",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 23:08:48",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_230608\\resultado_assinatura_visual_20260114_230608.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 10.65,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        233,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_230608\\resultado_heatmap_20260114_230608.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 1.05,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        361,
+                        158
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_224217",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 22:45:19",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "ASSINATURA_VISUAL",
+                "caminho_visual": "data\\output\\exp_sr20260114_224217\\resultado_assinatura_visual_20260114_224217.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.77,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        196,
+                        266
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_224217\\resultado_heatmap_20260114_224217.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.29,
+                    "intensidade_max": 0,
+                    "ponto_critico_xy": [
+                        341,
+                        155
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_223038",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 22:36:00",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "FUNDIDO",
+                "caminho_visual": "data\\output\\exp_sr20260114_223038\\resultado_fundido_20260114_223038.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.77,
+                    "intensidade_max": 184.64,
+                    "ponto_critico_xy": [
+                        196,
+                        266
+                    ]
+                }
+            },
+            {
+                "tipo": "DETECCAO",
+                "caminho_visual": "data\\output\\exp_sr20260114_223038\\resultado_deteccao_20260114_223038.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.4,
+                    "intensidade_max": 192015.0,
+                    "ponto_critico_xy": [
+                        442,
+                        0
+                    ]
+                }
+            },
+            {
+                "tipo": "FLUXO_OPTICO",
+                "caminho_visual": "data\\output\\exp_sr20260114_223038\\resultado_fluxo_optico_20260114_223038.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 9.17,
+                    "intensidade_max": 827.12,
+                    "ponto_critico_xy": [
+                        12,
+                        250
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_223038\\resultado_heatmap_20260114_223038.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 44.84,
+                    "intensidade_max": 407745.0,
+                    "ponto_critico_xy": [
+                        534,
+                        3
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_221335",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 22:17:17",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "FUNDIDO",
+                "caminho_visual": "data\\output\\exp_sr20260114_221335\\resultado_fundido_20260114_221335.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 2.92,
+                    "intensidade_max": 176.01,
+                    "ponto_critico_xy": [
+                        234,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "DETECCAO",
+                "caminho_visual": "data\\output\\exp_sr20260114_221335\\resultado_deteccao_20260114_221335.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.3,
+                    "intensidade_max": 97155.0,
+                    "ponto_critico_xy": [
+                        442,
+                        0
+                    ]
+                }
+            },
+            {
+                "tipo": "FLUXO_OPTICO",
+                "caminho_visual": "data\\output\\exp_sr20260114_221335\\resultado_fluxo_optico_20260114_221335.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 7.64,
+                    "intensidade_max": 812.53,
+                    "ponto_critico_xy": [
+                        12,
+                        257
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_221335\\resultado_heatmap_20260114_221335.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 2.62,
+                    "intensidade_max": 109905.0,
+                    "ponto_critico_xy": [
+                        67,
+                        334
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_220228",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 22:03:50",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "FLUXO_OPTICO",
+                "caminho_visual": "data\\output\\exp_sr20260114_220228\\resultado_fluxo_optico_20260114_220228.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 7.64,
+                    "intensidade_max": 20313.21,
+                    "ponto_critico_xy": [
+                        12,
+                        257
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_220130",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 22:02:07",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "DETECCAO",
+                "caminho_visual": "data\\output\\exp_sr20260114_220130\\resultado_deteccao_20260114_220130.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.22,
+                    "intensidade_max": 110160.0,
+                    "ponto_critico_xy": [
+                        442,
+                        0
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_215635",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 21:57:26",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_215635\\resultado_heatmap_20260114_215635.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 44.63,
+                    "intensidade_max": 203745.0,
+                    "ponto_critico_xy": [
+                        523,
+                        3
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_214358",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 21:44:34",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_214358\\resultado_heatmap_20260114_214358.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 14.43,
+                    "intensidade_max": 135915.0,
+                    "ponto_critico_xy": [
+                        342,
+                        1
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_184845",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 18:49:28",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_184845\\resultado_heatmap_20260114_184845.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 46.42,
+                    "intensidade_max": 135915.0,
+                    "ponto_critico_xy": [
+                        342,
+                        1
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_184645",
+        "video_original": "vd44.mp4",
+        "data_processamento": "14/01/2026 18:46:53",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_184645\\resultado_heatmap_20260114_184645.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 68.78,
+                    "intensidade_max": 25500.0,
+                    "ponto_critico_xy": [
+                        226,
+                        0
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_184137",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 18:44:43",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "FUNDIDO",
+                "caminho_visual": "data\\output\\exp_sr20260114_184137\\resultado_fundido_20260114_184137.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 6.42,
+                    "intensidade_max": 168.42,
+                    "ponto_critico_xy": [
+                        234,
+                        284
+                    ]
+                }
+            },
+            {
+                "tipo": "DETECCAO",
+                "caminho_visual": "data\\output\\exp_sr20260114_184137\\resultado_deteccao_20260114_184137.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.47,
+                    "intensidade_max": 70890.0,
+                    "ponto_critico_xy": [
+                        442,
+                        0
+                    ]
+                }
+            },
+            {
+                "tipo": "FLUXO_OPTICO",
+                "caminho_visual": "data\\output\\exp_sr20260114_184137\\resultado_fluxo_optico_20260114_184137.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 8.04,
+                    "intensidade_max": 20517.7,
+                    "ponto_critico_xy": [
+                        12,
+                        40
+                    ]
+                }
+            },
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_184137\\resultado_heatmap_20260114_184137.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 46.42,
+                    "intensidade_max": 135915.0,
+                    "ponto_critico_xy": [
+                        342,
+                        1
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_183801",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 18:38:42",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_183801\\resultado_heatmap_20260114_183801.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 46.42,
+                    "intensidade_max": 135915.0,
+                    "ponto_critico_xy": [
+                        342,
+                        1
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_183028",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 18:31:10",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "HEATMAP",
+                "caminho_visual": "data\\output\\exp_sr20260114_183028\\resultado_heatmap_20260114_183028.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 8.0,
+                    "intensidade_max": 89760.0,
+                    "ponto_critico_xy": [
+                        33,
+                        352
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id_experimento": "20260114_183021",
+        "video_original": "vd2.mp4",
+        "data_processamento": "14/01/2026 18:30:21",
+        "resumo_seguranca": "Avaliado",
+        "analises": []
+    },
+    {
+        "id_experimento": "20260114_182807",
+        "video_original": "vd43.mp4",
+        "data_processamento": "14/01/2026 18:28:13",
+        "resumo_seguranca": "Avaliado",
+        "analises": [
+            {
+                "tipo": "FLUXO_OPTICO",
+                "caminho_visual": "data\\output\\exp_sr20260114_182807\\resultado_fluxo_optico_20260114_182807.png",
+                "inteligencia_extraida": {
+                    "area_ativa_percentual": 0.45,
+                    "intensidade_max": 1058.99,
+                    "ponto_critico_xy": [
+                        622,
+                        124
+                    ]
+                }
+            }
+        ]
+    }
+]

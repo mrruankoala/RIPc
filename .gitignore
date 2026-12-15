@@ -1,0 +1,70 @@
+# =========================
+# Ambiente virtual Python
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Cache e lixo do Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code (somente configs úteis)
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# =========================
+# DADOS BRUTOS (NUNCA versionar)
+# =========================
+data/input/
+data/output/
+**/input/
+**/output/
+
+
+# Opcional: manter estrutura vazia
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# =========================
+# Dados externos pesados
+# =========================
+*.nc
+*.grib
+*.grb
+*.hdf
+*.h5
+*.tif
+*.tiff
+*.jp2
+*.zip
+*.mp4
+
+# =========================
+# Logs e temporários
+# =========================
+*.log
+*.tmp
+*.swp
+*.bak
+
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+
